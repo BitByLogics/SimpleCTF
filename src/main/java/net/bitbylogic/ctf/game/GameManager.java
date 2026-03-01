@@ -382,6 +382,8 @@ public class GameManager {
         this.state = GameState.IN_PROGRESS;
         timer.setStateStartTime(System.currentTimeMillis());
 
+        updateBossBar();
+
         players.values().forEach(gamePlayer -> gamePlayer.asBukkitPlayer().ifPresent(player -> {
             bossBar.addViewer(player);
             player.teleport(flags.get(gamePlayer.getTeam()).getBaseLocation());
