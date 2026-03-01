@@ -1,0 +1,8 @@
+name: SimpleCTF
+version: '1.0.0'
+main: net.bitbylogic.ctf.SimpleCTF
+api-version: '1.21'
+authors: [ BitByLogic ]
+commands:
+  ctf:
+    aliases: [ "capturetheflag" ]

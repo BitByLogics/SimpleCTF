@@ -1,0 +1,11 @@
+Settings:
+  # The number of captures required to win a game
+  Score-To-Win: 3
+  # The distance in blocks a player must be from their flag base to capture an enemies flag
+  Capture-Distance: 3
+  # The duration of the game, in minutes
+  Game-Duration: 10
+  # The waiting period after a game ends, in seconds
+  Ending-Duration: 5
+  # The title of the score boss bar
+  Score-Bar-Title: "<red><red_score> <dark_gray>| <blue><blue_score>"

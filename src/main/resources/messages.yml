@@ -1,0 +1,13 @@
+Messages:
+  Waiting: "<red>Waiting to start..."
+  Flag-Picked-Up: "<green><player> <gold>has picked up <team>'s <gold>flag!"
+  Flag-Dropped: "<green><player> <gold>has dropped <team>'s <gold>flag!"
+  Flag-Captured: "<green><player> <gold>has captured <team>'s <gold>flag!"
+  Flag-Returned: "<green><player> <gold>has returned <team>'s <gold>flag!"
+  Game-Timeout: "<red>The game has run out of time!"
+  Game-Forfeit: "<red><team> <gold>has forfeited the game due to having no players!"
+  Game-Won: "<red><team> <gold>has won the game!"
+  Game-Stopped: "<red>The game has stopped!"
+  Game-Started: "<gold>The game has started!"
+  Player-Joined: "<green><player> <gold>has joined the <team><gold>."
+  Player-Left: "<red><player> <gold>has left the game."
