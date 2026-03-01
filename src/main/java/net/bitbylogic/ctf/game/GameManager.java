@@ -312,7 +312,7 @@ public class GameManager {
 
         broadcastMessage(MessageUtil.get("Flag-Captured",
                 Placeholder.unparsed("player", player.getName()),
-                Placeholder.component("team", playerTeam.getDisplayName()))
+                Placeholder.component("team", team.getDisplayName()))
         );
 
         broadcastSound(Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 1f, 1f);
