@@ -46,7 +46,7 @@ public final class SimpleCTF extends JavaPlugin {
 
     @Override
     public void onDisable() {
-        gameManager.reset();
+        gameManager.cleanup();
     }
 
     private void loadMessages() {

@@ -414,7 +414,10 @@ public class GameManager {
         timer.runTaskTimer(plugin, 0, 1);
 
         updateBossBar();
+        cleanup();
+    }
 
+    public void cleanup() {
         flags.values().forEach(flag -> {
             if(flag.getDroppedLocation() == null) {
                 return;
